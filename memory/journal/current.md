@@ -149,3 +149,7 @@
 - 18:51 act: {"say":"Troi, dusk 1239, health 20, hunger 20, no shelter. I hold still at the Stores chests with Worf, Zeoblue, Lewis and Picard in sight. I take no food while others are hungrier."}
 - 19:04 act: {"say":"Deanna, night 1239. Holding at the Stores with Zeoblue, Lewis, Picard and Worf. I have no planks and no bed. Leonardo, if a spare plank or a bed slot comes free, I would take it.","reasoning":
 - 19:28 act: {"say":"Troi, midday 1241, at the Stores, health 20, hunger 20, no planks. Riker, I will be the second viewer for your checked cell. Name it and I will look at it from in sight.","reasoning":"Offer to
+- 19:30 act: {"say":"It's night, and I'm glad to be with you all. How is everyone holding up? I have no bed and an empty pack, so I'll stay here with the group."}
+- 19:36 act: {"say":"Data, Zeoyellow: I am glad you are coming back to the chests. Come into the group's sight and stay there. How are you feeling, both of you?"}
+- 19:40 act: {"say":"Morning, all. Troi at the Stores chests, health 20, hunger 20, empty pack. Zeoyellow, Data, how are your health and hunger now? I am holding here in sight of the group."}
+- 19:45 act: {"say":"Riker, I am sorry about your loss. The Stores chests hold cooked pork and the sign says food; take what you need, and I hold nothing to give. Picard, Data, hunger at 6 is when you should eat f
