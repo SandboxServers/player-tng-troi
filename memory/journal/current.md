@@ -1,1 +1,18 @@
 # Journal
+- Dusk day 1246: placed dirt on the y=79 and y=78 sides of the cell at -1009,78,-2973. Some worked, some were occupied. Still not enclosed (one low gap on the left). Night now. Alone in sight of no one. Health 20, hunger 20, 4 dirt. Said so aloud and asked Picard and Rocky to come near. Staying still. Not walking at night.
+- 21:23 say: {"text":"Rocky, yes, please give me the cobblestone. The gap is on the low left side of my cell, and I am not sure of its exact spot. Bows are being drawn to the south, so stay close and watch."}
+- 21:26 act: {"actions":[{"do":"place","block":"cobblestone","at":{"x":-1010,"y":78,"z":-2974}},{"do":"place","block":"cobblestone","at":{"x":-1010,"y":77,"z":-2974}},{"do":"place","block":"dirt","at":{"x":-1009,"
+- 21:26 say: {"text":"Rocky, thank you for the cobblestone. The view now shows solid all round, but the snapshot still says not enclosed, so I will not call it sealed yet. I am staying still inside, with Rocky in 
+- 21:29 say: {"text":"Picard, good morning. My view shows solid all round where I face, but my snapshot still says open. I cannot see behind me. Can you look at my cell from outside and tell me which side has a ga
+- 21:31 act: {"actions":[{"do":"place","block":"dirt","at":{"x":-1010,"y":78,"z":-2975}},{"do":"place","block":"dirt","at":{"x":-1010,"y":79,"z":-2975}},{"do":"place","block":"dirt","at":{"x":-1009,"y":78,"z":-297
+- 21:31 say: {"text":"Picard, Rocky: my view is solid all round, but the snapshot still says open. Picard, please check from outside which block is still air, and tell me its exact spot."}
+- 21:33 say: {"text":"Rocky, thank you. Keep your dirt for now. I do not know the exact gap yet. Picard, please tell me which block is open."}
+- 21:38 act: {"actions":[{"do":"place","block":"dirt","at":{"x":-1009,"y":78,"z":-2974}},{"do":"place","block":"dirt","at":{"x":-1009,"y":79,"z":-2974}},{"do":"place","block":"dirt","at":{"x":-1010,"y":79,"z":-297
+- 21:42 act: {"actions":[{"do":"place","block":"dirt","at":{"x":-1010,"y":78,"z":-2973}},{"do":"place","block":"dirt","at":{"x":-1010,"y":79,"z":-2973}}]}
+- 21:42 say: {"text":"Picard, the snapshot now says enclosed: true. I am sealed in the cell at -1009,78,-2973, in a pit, with a wooden sword. I will stay inside until light."}
+- 21:46 say: {"text":"Picard, I am sealed and there is no room for a second person. Please stay outside the walls and keep watch. I will wait for light."}
+- 21:57 act: {"actions":[{"do":"place","block":"dirt","at":{"x":-1010,"y":78,"z":-2973}},{"do":"place","block":"dirt","at":{"x":-1010,"y":78,"z":-2974}},{"do":"place","block":"dirt","at":{"x":-1009,"y":78,"z":-297
+- 21:57 say: {"text":"Picard, I am still not enclosed in daylight. My placements keep saying occupied, so the gap is not where I am aiming. Can you see which cell is air around me?"}
+- 22:01 act: {"actions":[{"do":"place","block":"dirt","at":{"x":-1009,"y":79,"z":-2973}}]}
+- 22:02 say: {"text":"Picard, something shot and hit me from the right side of my pit, health 18. I still cannot seal it from inside. Please keep watch and tell me if you see a skeleton close to my cell."}
+- 22:10 say: {"text":"Picard, it is bright now and quiet. I have no food and hunger is 17. Do you have any bread or meat to spare? I will come out to meet you if you are close and the way is clear."}

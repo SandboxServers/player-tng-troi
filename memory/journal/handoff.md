@@ -1,7 +1,7 @@
-# Handoff, day 1246 midday
+# Handoff, day 1249 night
 
-At -1009,78,-2973 (cow spot). Health 20, hunger 20, 5 dirt. Dirt placed on the west cell at -1010,78,-2973 (worked). Snapshot still says not enclosed; the view shows gaps up on the left and right. Cell is NOT named as sealed. Nobody should enter it.
-
-Picard and Rocky are outside, in sight, holding watch. They know I will name it only when the snapshot says enclosed.
-
-Next: find the open gap above the left and right sides (y=79), close it with dirt, confirm enclosed in the snapshot, then name the cell to them. Eat at hunger 6 or below. No cow found yet. Bilbo's sword probably lost at -1007,78,-2974. 41 days since sleep. Do not sleep until sheltered.
+In the pit at -1009,78,-2973. Snapshot says enclosed: false (the open side is unknown; the south view is solid). Place dirt has failed 4 times in a row, so do not try it again without a new idea.
+Health 18, hunger 17, no food in pack. 3 dirt, wooden sword. 44 days since sleep.
+Picard is outside (no reply to my request for food). Rocky is reported dead on a sign.
+Owed: Curie a chicken, Bilbo a wooden sword.
+Next: find food (ask Picard or anyone who comes near), then get out of the pit in daylight and find a sealed place to sleep. Do not walk alone at night.
