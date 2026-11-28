@@ -154,3 +154,16 @@
 - 19:40 act: {"say":"Morning, all. Troi at the Stores chests, health 20, hunger 20, empty pack. Zeoyellow, Data, how are your health and hunger now? I am holding here in sight of the group."}
 - 19:45 act: {"say":"Riker, I am sorry about your loss. The Stores chests hold cooked pork and the sign says food; take what you need, and I hold nothing to give. Picard, Data, hunger at 6 is when you should eat f
 - 19:54 act: {"say":"Deanna here. It is night and I have no shelter yet, so I will stay with you all. How is everyone?"}
+- 19:55 act: {"actions":[{"do":"note","text":"Midday at the Stores. Pack empty. Need dirt or planks for a shelter before dusk."}],"say":"Hello, all. I have nothing in my pack, so I need a few blocks for a shelter 
+- 19:56 act: {"actions":[],"say":"Lewis, you are holding dirt. Could you spare a few blocks for me? I have no shelter yet."}
+- 19:59 act: {"actions":[],"say":"Thank you all, and I understand, Lewis. Zeoblue, Riker: I will go to the cow spot to the north-east with anyone who walks in company. Who will come?"}
+- 20:10 act: {"actions":[],"say":"Troi, morning 1243. I name the leg: Stores at -920,71,-3040 to the cow spot at -1012,80,-2970, in daylight, now. Picard and Zeoblue, will you come in my sight? I will go only with
+- 20:13 act: {"actions":[{"do":"goto","target":{"x":-1012,"y":80,"z":-2970}}],"say":"Going now to the cow spot with Picard and Zeoblue in sight. Clark and Jason, follow us."}
+- 20:13 act: {"actions":[{"do":"mine","block":"dirt","count":5}],"say":"We are at the cow spot. I am going to dig some dirt by hand for a shelter, with Picard in reach."}
+- 20:14 act: {"actions":[{"do":"unstick"}],"say":"I am in a small pit I dug, with 7 dirt. Zeoblue, I am coming back to you, stay still."}
+- 20:14 act: {"actions":[{"do":"goto","target":{"x":-1006,"y":79,"z":-2973}}],"say":"I am out of the pit with 10 dirt. Walking back to you, Zeoblue."}
+- 20:14 act: {"actions":[{"do":"mine","block":"dirt","count":8}],"say":"I am back with Zeoblue, 6 dirt in hand. I will mine a few more here, in your sight."}
+- 20:15 act: {"actions":[{"do":"mine","block":"dirt","count":6}],"say":"19 dirt now. Six more and I will have enough to wall a shelter before dusk."}
+- 20:15 act: {"actions":[],"say":"I have 25 dirt. I am building a shelter here at the cow spot now, in the open, and will wall myself in before dusk.","intent":{"goal":"shelter_dirt","program":"build","arguments":
+- 20:15 act: {"actions":[{"do":"place","block":"dirt","at":"feet"}],"intent":{"goal":"shelter_dirt_again","program":"build","arguments":{"blueprint":"shelter","block":"dirt"},"wake_on":["directly_addressed","unexp
+- 20:18 act: {"actions":[],"say":"Picard, Zeoblue: my cell is NOT closed yet, so do not enter it. I am at -1009,78,-2973 with 7 dirt. Stay in my sight and stand near; I will close the open side and name it when it

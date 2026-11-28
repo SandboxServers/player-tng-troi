@@ -1,7 +1,7 @@
-# Handoff, midday 1241
+# Handoff, day 1243 morning
 
-At the Stores chests, -920,71,-3040, in sight of Lewis, Picard, Zeoblue, Worf. Health 20, hunger 20, pack empty. Not enclosed, no bed, 36 days since sleep. Nothing half-done.
+At -1009,78,-2973 (cow spot, my unfinished dirt cell). Health 20, hunger 20, 7 dirt in pack. Not enclosed by the snapshot flag, though the view shows solid walls to the south-east. Night passed without harm.
 
-Last said: offered Riker to be the second viewer for his checked cell (he holds 6 dark oak planks for named cells). Leonardo is giving a spare sword to Lewis only when Lewis stands apart.
+Picard and Zeoblue (Rocky) are nearby, in sight, outside the cell. I told them not to enter until I say it is sealed.
 
-Next: hold with the group, do not walk alone. Eat when hunger is 6 or below. Ask Riker to name a cell and check it with me. Be sheltered before dusk. Give Curie her chicken only if I hold one (none now). Bilbo's sword is probably lost at -1007,78,-2974.
+Next: find the open side with view, seal it with dirt, then name the cell to them. Eat when hunger is 6 or below. Still no cows. Bilbo's sword is probably lost at -1007,78,-2974. 38 days since sleep.
