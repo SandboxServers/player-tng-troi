@@ -153,3 +153,4 @@
 - 19:36 act: {"say":"Data, Zeoyellow: I am glad you are coming back to the chests. Come into the group's sight and stay there. How are you feeling, both of you?"}
 - 19:40 act: {"say":"Morning, all. Troi at the Stores chests, health 20, hunger 20, empty pack. Zeoyellow, Data, how are your health and hunger now? I am holding here in sight of the group."}
 - 19:45 act: {"say":"Riker, I am sorry about your loss. The Stores chests hold cooked pork and the sign says food; take what you need, and I hold nothing to give. Picard, Data, hunger at 6 is when you should eat f
+- 19:54 act: {"say":"Deanna here. It is night and I have no shelter yet, so I will stay with you all. How is everyone?"}
