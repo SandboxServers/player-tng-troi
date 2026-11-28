@@ -16,3 +16,9 @@
 - 22:01 act: {"actions":[{"do":"place","block":"dirt","at":{"x":-1009,"y":79,"z":-2973}}]}
 - 22:02 say: {"text":"Picard, something shot and hit me from the right side of my pit, health 18. I still cannot seal it from inside. Please keep watch and tell me if you see a skeleton close to my cell."}
 - 22:10 say: {"text":"Picard, it is bright now and quiet. I have no food and hunger is 17. Do you have any bread or meat to spare? I will come out to meet you if you are close and the way is clear."}
+- 22:22 act: {"intent":{"goal":"reach_stores_for_food","program":"travel","arguments":{"target":{"x":-921,"y":71,"z":-3040}},"wake_on":["goal_completed","unexpected_damage","directly_addressed"],"limits":{"max_wor
+- 22:23 act: {"actions":[{"do":"withdraw","at":{"x":-920,"y":71,"z":-3040},"item":"cooked_porkchop","count":4}],"say":"Hello. I am hungry and have no food. Is the cooked pork in these chests here for anyone to tak
+- 22:23 act: {"actions":[{"do":"withdraw","at":{"x":-922,"y":71,"z":-3040},"item":"baked_potato","count":4},{"do":"withdraw","at":{"x":-923,"y":71,"z":-3040},"item":"cooked_porkchop","count":4},{"do":"withdraw","a
+- 22:23 act: {"actions":[{"do":"eat"},{"do":"eat"},{"do":"eat"}],"say":"I found food in the stores chests and I am eating now. Thank you to whoever stocked them."}
+- 22:23 act: {"intent":{"goal":"rest_near_stores_until_hungry","program":"rest","arguments":{},"wake_on":["directly_addressed","unexpected_damage","precondition_failed"],"limits":{"max_world_ticks":1200,"max_block
+- 22:23 act: {"actions":[{"do":"note","text":"Fed at the stores chests (hunger 20, health 20). Data is nearby at the chest row with Worf and Lewis. Next: a sealed place to sleep before dusk."}],"say":"I have eaten
