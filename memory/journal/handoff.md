@@ -1,7 +1,7 @@
-# Handoff, day 1243 morning
+# Handoff, day 1246 midday
 
-At -1009,78,-2973 (cow spot, my unfinished dirt cell). Health 20, hunger 20, 7 dirt in pack. Not enclosed by the snapshot flag, though the view shows solid walls to the south-east. Night passed without harm.
+At -1009,78,-2973 (cow spot). Health 20, hunger 20, 5 dirt. Dirt placed on the west cell at -1010,78,-2973 (worked). Snapshot still says not enclosed; the view shows gaps up on the left and right. Cell is NOT named as sealed. Nobody should enter it.
 
-Picard and Zeoblue (Rocky) are nearby, in sight, outside the cell. I told them not to enter until I say it is sealed.
+Picard and Rocky are outside, in sight, holding watch. They know I will name it only when the snapshot says enclosed.
 
-Next: find the open side with view, seal it with dirt, then name the cell to them. Eat when hunger is 6 or below. Still no cows. Bilbo's sword is probably lost at -1007,78,-2974. 38 days since sleep.
+Next: find the open gap above the left and right sides (y=79), close it with dirt, confirm enclosed in the snapshot, then name the cell to them. Eat at hunger 6 or below. No cow found yet. Bilbo's sword probably lost at -1007,78,-2974. 41 days since sleep. Do not sleep until sheltered.

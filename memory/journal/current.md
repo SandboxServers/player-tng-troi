@@ -167,3 +167,14 @@
 - 20:15 act: {"actions":[],"say":"I have 25 dirt. I am building a shelter here at the cow spot now, in the open, and will wall myself in before dusk.","intent":{"goal":"shelter_dirt","program":"build","arguments":
 - 20:15 act: {"actions":[{"do":"place","block":"dirt","at":"feet"}],"intent":{"goal":"shelter_dirt_again","program":"build","arguments":{"blueprint":"shelter","block":"dirt"},"wake_on":["directly_addressed","unexp
 - 20:18 act: {"actions":[],"say":"Picard, Zeoblue: my cell is NOT closed yet, so do not enter it. I am at -1009,78,-2973 with 7 dirt. Stay in my sight and stand near; I will close the open side and name it when it
+- 20:22 act: {"actions":[],"say":"Troi here, morning 1243, health 20, hunger 20, 7 dirt. My cell is not closed yet, so Picard and Zeoblue, please stay outside and in my sight. I am checking the open side now."}
+- 20:23 say: {"text":"Rocky, I can see you, thank you. The cell is still not sealed, so please stay outside it. I am checking the open side before I place any dirt."}
+- 20:23 act: {"actions":[],"say":"Rocky, Picard: I checked the survey. The cell still has air on several sides, so it is not sealed and nobody should enter it yet. I will hold here in your sight and tell you when 
+- 20:32 act: {"actions":[{"do":"place","block":"dirt","at":{"x":-1009,"y":79,"z":-2973}}],"say":"Rocky, Picard: dusk now, the cell is still open on the sides. I am capping the top first and will check each side. N
+- 20:32 act: {"actions":[],"say":"Troi here, dusk 1244. The cell has a gap low on the left and right, and my cap went in. Still not sealed, so nobody enters. Rocky, Picard, stay in my sight beside me. I will keep 
+- 20:36 act: {"actions":[],"say":"Troi, morning 1244. The view now shows solid walls except a low gap on each side. The cell is still not sealed. I will not name it until the snapshot says enclosed. Rocky, Picard:
+- 20:50 say: {"text":"Troi, morning 1245, health 20, hunger 20. A spider was near and I am alone right now; Rocky is out of sight. Rocky, Picard, where are you? I am staying put in this open cell and will not walk
+- 20:58 say: {"text":"Picard, Rocky: it is dusk and the cell is still open on the left and right at my level. I am not walking. I will stay here in the open and not place anything else until I can see clearly. Ple
+- 21:10 say: {"text":"Morning, Picard, Rocky. Not sealed yet. I am checking the gaps in daylight now and will place dirt only where I can see the gap. Stay outside and in sight."}
+- 21:10 act: {"actions":[{"do":"place","block":"dirt","at":{"x":-1010,"y":78,"z":-2973}}],"say":"Placing dirt on the open cell to my west, then I will check again."}
+- 21:11 say: {"text":"Picard, Rocky: the west side is filled now. The cell is still not enclosed; the gaps are up on the left and right. I will keep closing them in daylight and name it only when the snapshot says
