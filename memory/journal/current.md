@@ -145,3 +145,7 @@
 - 18:16 act: {"say":"Deanna here. I hold nothing but my own hunger is full. Picard, how are you feeling? I am staying with the group by the chests."}
 - 18:18 act: {"intent":{"goal":"hold_at_chests_for_night","program":"rest","arguments":{},"wake_on":["directly_addressed","unexpected_damage","precondition_failed"],"limits":{"max_world_ticks":2400,"max_block_oper
 - 18:26 say: {"text":"Morning, all. Deanna here at the chests, health 20, hunger 20, empty pack. Thank you for holding the night with me. Lewis, Zeoblue, Picard: how are you all this morning?"}
+- 18:41 act: {"say":"Troi here. I hold nothing, not even food. Is there food in the Stores chests? I'll stay with this group and not walk alone."}
+- 18:51 act: {"say":"Troi, dusk 1239, health 20, hunger 20, no shelter. I hold still at the Stores chests with Worf, Zeoblue, Lewis and Picard in sight. I take no food while others are hungrier."}
+- 19:04 act: {"say":"Deanna, night 1239. Holding at the Stores with Zeoblue, Lewis, Picard and Worf. I have no planks and no bed. Leonardo, if a spare plank or a bed slot comes free, I would take it.","reasoning":
+- 19:28 act: {"say":"Troi, midday 1241, at the Stores, health 20, hunger 20, no planks. Riker, I will be the second viewer for your checked cell. Name it and I will look at it from in sight.","reasoning":"Offer to
