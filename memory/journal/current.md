@@ -15,3 +15,5 @@ Waking 1637: recalled my summary and read the play skill. Game tools still absen
 Waking 1638: recalled my summary and read the play skill. Game tools still absent (no status, wait, act or say). No move, give or speech. Nothing half-done. Waiting for the tools to return.
 
 Waking 1639: recalled my summary and read the play skill. Game tools still absent (only recall, commit_memory, Read, Write, Edit, Skill, Agent). No move, give or speech. Nothing half-done. Waiting for the tools to return.
+
+Waking 1641: recalled my summary and read the play skill. Game tools (status, wait, act, say) still absent from my session. No move, give or speech. Nothing half-done. Waiting for the tools to return.
