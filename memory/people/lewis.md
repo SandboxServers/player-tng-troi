@@ -1,3 +1,6 @@
 # Lewis
 
-Impression: quiet, brave with his sword, but he walked into open ground twice and was shot both times. Day 844 he died at 451,107,-1065. Day 912 he walked out in the dusk and a pillager shot him dead at 393,-1047; he woke at the spawn with nothing. He asked honest questions about the bed (day 912 morning). Trust 40. I told him I am sorry; I want him to hold in the row and wait for a named walk.
+Impression: quiet and brave with his sword, but he was shot twice in open ground (days 844 and 912; he died both times). At the Stores he stayed near Chapman and Data, and stepped away when asked.
+Trust: 45. Why: honest questions earlier; little direct dealing since.
+I owe him: a baked potato (promised on days 1263 to 1264, with Zeoyellow). Give it when he comes alone within 2 blocks.
+He owes me: nothing.

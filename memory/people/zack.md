@@ -1,3 +1,6 @@
 # Zack
 
-Trust: 76/100. Calm and clear. Holds at the row with Worf, Jason and Wesley; walks nowhere until two readers confirm a cell past 423. Day 1052: health 13, hunger 14, no food; thanked me for the offer of my sweet and asked me to keep it for a harder day. Day 1098 morning: health 13, hungry, pack empty; said "good to hear you." Keeps Leonardo first in line for the potatoes.
+Impression: calm and clear. Gave me 2 dirt when I asked alone (around day 1273). Offered a jungle plank; it went to Picard by mistake. Earlier (day 1052 and 1098) he was hungry and kept a sweet for a harder day.
+Trust: 65. Why: he gave dirt when asked, but the plank did not reach me.
+I owe him: a baked potato (offered on day 1255), when he comes alone and names himself.
+He owes me: a jungle plank, to be given to me, not to Picard.

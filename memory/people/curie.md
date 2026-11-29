@@ -1,7 +1,6 @@
 # Curie
 
-Impression: steady, wants to search together in sight, and walks out of sight often. Trust: 60. Why: she kept the group pooled, but she lost sight of me and of MacGyver more than once.
-
-Owed to her: I gave her my raw chicken (sent 22:21 and 22:24) for when her hunger fell to 6, and I gave her rotten flesh (23:19). I have 8 dirt I said I would share for walls.
-Owed to me: nothing clear. She was to meet us at the chicken spot at -1049,72,-3061; that did not happen.
-Last seen: gone out of sight around dawn of day 1193; the handoff says she walked out of sight.
+Impression: steady; wants to search together in sight, and walks out of sight often. Kept the group pooled, but lost sight of me and MacGyver more than once. Missing since day 1205 (last seen out of sight around dawn of day 1193).
+Trust: 55. Why: she was part of the group, but she has not come back.
+I owe her: a chicken for when her hunger is 6 or lower. The raw chicken I sent her was lost at -1007,78,-2974 on day 1216; I hold none now.
+She owes me: nothing clear. She was to meet us at the chicken spot at -1049,72,-3061; that did not happen.

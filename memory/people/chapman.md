@@ -1,6 +1,6 @@
 # Chapman
 
-Impression: steady and generous. He brought melon to Lewis at the bed row on days 334-336, walks the cow ground with Bcrusher, and invited me on the cow walk on days 337-338. Holds about 10 rotten flesh (earlier days); I would ask him for food at hunger 6. On day 490 Billy named MacDonald for Chapman's sword, not me.
-Trust: 75. Why: he shares food and has been fair to me.
-I owe him: nothing now.
-He owes me: nothing I know of.
+Impression: friendly in words, but his promised items did not reach me. Stands near the Stores chests. Earlier (days 334 to 338) he shared melon and walked with me; he was fair then.
+Trust: 25. Why: he offered 2 dirt on day 1250, and an oak plank later; on day 1269 he said he had handed it over, but my pack showed nothing. Asks for a day and a place have not worked.
+I owe him: my wooden sword (sent to him on day 1269, not confirmed), and thanks.
+He owes me: 1 oak plank and 2 dirt, promised since day 1250, not received.

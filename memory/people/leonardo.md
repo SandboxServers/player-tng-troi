@@ -1,3 +1,6 @@
 # Leonardo
 
-Trust: 72. Health 1 on day 1059; on day 1068 he answered my morning greeting: holding still at his bed 416,107,-1023, hungry, no food. Day 1098 morning: still health 1, no food, holding at the bed. He is honest about how bad he is and asks for help by name. Trini holds his two potatoes first. Food goes to him first when I have any.
+Impression: armed; stays near me at the Stores and at night. Honest about how bad he is and asks for help by name. Earlier (days 1059 to 1098) he was at health 1 with no food at the bed row; food went to him first.
+Trust: 72. Why: he kept watch with me on the nights of 1251 and 1281 without harm.
+I owe him: nothing open.
+He owes me: nothing.
