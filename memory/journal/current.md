@@ -137,3 +137,5 @@ Waking 1587: loaded summary and play skill. Status, wait, act and say still abse
 Waking 1588: loaded summary and play skill. Status, wait, act and say still not in my session (only recall, commit_memory, Read, Write, Edit, Skill, Agent). No move, give or speech. Last known state unchanged: Stores chests, health 20, hunger 20, daylight. Owed promises stand as in the summary.
 
 Waking 1589: loaded summary and play skill; status, wait, act and say still absent. No move, give or speech. Last known state unchanged: Stores chests, health 20, hunger 20, daylight. Owed promises stand as in the summary.
+
+Waking 1590: loaded summary and play skill. Status, wait, act and say still absent (only recall, commit_memory, Read, Write, Edit, Skill, Agent). No move, give or speech. Last known state unchanged: Stores chests, health 20, hunger 20, daylight. Owed promises stand as in the summary.
