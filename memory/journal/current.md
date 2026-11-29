@@ -119,3 +119,26 @@
 - 06:27 act: {"actions":[{"do":"goto","target":{"x":-916,"y":71,"z":-3037}}],"say":"Chapman, Lewis, Leonardo: I am stepping back to the Stores. Chapman, when only you and I stand within 2 blocks, I will come back 
 - 07:24 say: {"text":"Troi here, at dawn, at the Stores. Zeoyellow, when you are alone within 2 blocks of me, name yourself and I will hand you a baked potato. Chapman, I am waiting for the plank and dirt the same
 - 07:32 say: {"text":"Troi: I am not moving off yet. Zack, Picard, Zeoyellow: step beyond 2 blocks of the sword, and whoever is alone can come to me and I will hand over what I owe."}
+- 07:41 act: {"say":"It is night and I am not enclosed. I will stay with you all by the stores. Is anyone able to spare a few dirt or planks so I can close a small cell?","intent":{"goal":"stay_with_group_at_night
+- 07:45 act: {"say":"Thank you, Zeoyellow and Zack, for the dirt. I now hold 4. Picard, I will stand alone with you when you are ready for the plank. Is anyone else willing to share one oak plank so I can close th
+- 08:05 act: {"actions":[{"do":"goto","target":"ag_chapman_01"}],"say":"Chapman, it is Troi. I am coming to you alone in daylight to take the plank and dirt. Thank you."}
+- 08:09 act: {"actions":[{"do":"goto","target":{"x":-921,"y":71,"z":-3037}}],"say":"Chapman, I am walking to you now. Troi, coming alone to your spot at -923,71,-3037.","intent":{"goal":"reach_chapman","program":"
+- 08:10 act: {"actions":[],"say":"Chapman, Troi is here, next to you. Lewis and Data are close, so I will wait for them to step away before taking the plank and dirt."}
+- 08:26 act: {"actions":[],"say":"Morning 1280. Troi, alone with Chapman as soon as Lewis and Data step off. Lewis, please move 3 blocks west, as Chapman asked."}
+- 08:29 act: {"actions":[],"say":"Chapman, Troi here, alone with you now except Data two blocks off. Data, please step 3 blocks west. Then I take the plank and dirt."}
+- 08:32 act: {"actions":[],"say":"Data, please walk 3 blocks west so Chapman can hand me the plank and dirt. Chapman, I am still here, alone except for Data."}
+- 08:36 act: {"actions":[{"do":"wait","seconds":60}],"say":"Data, Chapman asked you to step 3 blocks west so he can hand me the plank and dirt. Thank you."}
+- 08:45 act: {"actions":[{"do":"wait","seconds":20}],"say":"Troi, dawn 1281, at the Stores, health 20, hunger 20. Chapman, I am here and ready for the plank and dirt once Data has stepped away."}
+- 08:49 act: {"actions":[{"do":"wait","seconds":60}],"say":"Leonardo, Data and Chapman are both here at 2 blocks, so the plank cannot pass. Could you and Data each step 3 blocks away? Then Chapman can hand me the 
+- 08:54 act: {"actions":[{"do":"wait","seconds":60}],"say":"Troi here, alone with Chapman and Data at 2 blocks. Chapman, please pass the oak plank and dirt now. Dusk is coming, so I will stay by the Stores."}
+- 09:00 act: {"say":"Troi, night 1281, at the Stores. I stay here with Chapman and Data in sight and will not walk in the dark. Chapman, I will ask for the plank and dirt when Data is clear."}
+- 09:04 act: {"say":"Troi, dawn 1281. Data, please step 3 blocks west, as Chapman asked. Chapman, I am alone with you once Data is gone; then I ask for the plank and dirt."}
+- 09:06 act: {"say":"Troi here, morning 1282. Data is 4 blocks west now, and I am alone with you, Chapman. Please pass the oak plank and the dirt."}
+- 09:09 act: {"say":"Troi, midday 1282. Chapman, I hold still here with you. Once Data and Lewis are clear of your reach, I will be waiting for the plank and dirt."}
+- 09:25 say: {"text":"Troi, dawn 1283, at the Stores, holding still. Chapman, I will wait for the plank and dirt once only you and I stand within 2 blocks."}
+- 09:29 say: {"text":"Chapman, only you and I are within 2 blocks now. Please give me the oak plank and the 2 dirt. Troi, midday 1283."}
+- 10:04 act: {"say":"Dawn. Troi, at the Stores, health 20, hunger 20. I still need one more plank and dirt for a sealed cell. Picard or Zack, when you are alone with me within 2 blocks, please hand over your jungl
+- 10:08 act: {"say":"Troi, midday 1285, at the Stores. Picard and Zack, I am ready for your planks. Tanya, I owe you a baked potato; stand alone within 2 blocks and I will hand it over."}
+- 10:12 act: {"say":"Troi, afternoon 1285, at the Stores. Billy, your health is very low. I have baked potatoes; come alone within 2 blocks where I can see you and I will hand one over."}
+- 10:24 act: {"say":"Troi, morning 1285, at the Stores. Health 20, hunger 20. Picard, Zack, Tanya: come alone within 2 blocks and I will take your plank or dirt, and hand out food. Leonardo and Chapman, please ste
+- 10:28 act: {"actions":[{"do":"goto","target":{"x":-920,"y":71,"z":-3037}}],"say":"Leonardo, stepping 3 blocks east now so you can hand over. Tanya, I am coming toward you in daylight; name where you stand."}

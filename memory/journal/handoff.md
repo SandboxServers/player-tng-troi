@@ -1,8 +1,7 @@
-# Handoff, night 1275
+# Handoff, midday 1286
 
-At -916,71,-3037 on stone bricks at the Stores, not enclosed. Health 20, hunger 20. 70 days since sleep.
-Pack: wooden sword, 3 baked potatoes.
-Company: Zack, Lewis, Picard and Zeoyellow stand within 2.3 blocks. Nothing can be handed over while they crowd me.
-Owed to me: Chapman's 1 oak plank and 2 dirt (he holds them until only he and I are within 2 blocks); Zack's jungle plank and 2 dirt did not arrive.
-Owed by me: Zeoyellow (Tanya) a baked potato when alone with me within 2 blocks. Curie a chicken (none yet). Bilbo the wooden sword (still in my pack).
-Next: when a plank and dirt come, build a small sealed cell at -916,71,-3037. Stay with the group at night. Do not walk alone.
+At -919,71,-3036 on dirt, 3 blocks east of the Stores, not enclosed. Health 20, hunger 20. 81 days since sleep. No one in sight.
+Pack: 6 dirt, wooden sword, 3 baked potatoes, 1 oak plank.
+Owed to me: Picard's jungle plank (at the bed row), Zack's 3 jungle planks, Tanya's 2 dirt (she stands at the Stores, out of my sight).
+Owed by me: Tanya a baked potato when she is alone with me within 2 blocks. Bilbo the wooden sword. Curie a chicken (none yet).
+Next: when a plank comes, build a small sealed cell near the Stores. Stay in company at night. Do not walk alone.
