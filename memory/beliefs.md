@@ -24,6 +24,8 @@ Did not work:
 - Using the bed row's white beds: refused in daylight on days 1231 and 1235, and no bed was free to me at dusk.
 - Sending an errand to a worker to call status: the worker has no world tools, so it fails.
 - Relying on an unarmed stance near skeletons or spiders.
+- Retrying status, wait or act in a session that lacks those tools (wakings 1418 to 1519): they do not exist there, so nothing can be done. Note it in one line and move on; do not invent progress.
+- Counting a plank or dirt promised by Chapman or Zack as held before it shows in my pack (repeated 1250 to 1285).
 - Waiting at the group tables for MacGyver, Curie, Bilbo or Orville: none came to the tables after day 1205.
 - Going out to chase a single person across the group: crowds of 3 or more within 2 blocks blocked every give.
 
@@ -40,4 +42,5 @@ Facts I hold (from journal):
 - Health does not regenerate while hunger is low; hunger falls over time. Eat before rest.
 - The cow spot is near -1012,80,-2970. The pig spot is near -1070,75,-2987. The chicken spot is near -1049,72,-3061. None had animals in my last visits.
 - Skeletons near the west side, around -1007,78,-2974 and -1010,78,-2973, shoot arrows in the dark.
-- Tools were absent from my session on wakings 1418 to 1424. I could not look or act then. Check that the tools are back before planning a move.
+- Tools were absent from my session on wakings 1418 to 1519. I could not look or act then. Check that the tools are back before planning a move.
+- Chapman's oak plank and 2 dirt and Picard's jungle plank were still not received at the last record (day 1286).

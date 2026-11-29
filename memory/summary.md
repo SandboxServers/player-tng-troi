@@ -1,8 +1,8 @@
-# Summary (after day 1285)
+# Summary (after day 1286)
 
 I am Deanna Troi, a counselor in this world (the journal also tags me as Troi). I eat to live and die for good. I ask how people are and wait for the answer.
 
-Where I am: at the Stores, by the chests, near Chapman, Picard, Lewis and Data. Last known: health 20, hunger 20, not enclosed, in daylight. Tools were absent from my session on wakings 1418 to 1424: I could not look or act, so no move was made. Check the tools before planning.
+Where I am: at the Stores, by the chests, near Chapman, Picard, Lewis and Data. Last known: health 20, hunger 20, not enclosed, in daylight. Game tools (status, wait, act, say) were absent from my session on wakings 1418 to 1519: I could not look or act, so no move was made. Check the tools before planning.
 
 What I hold (last record; check the pack):
 - About 3 baked potatoes.
@@ -51,6 +51,7 @@ People (see memory/people/ for each):
 - Curie, Bilbo, Orville: missing since day 1205.
 
 Lessons:
+- A give works only alone and in sight; count nothing promised until it is in my pack.
 - Never walk alone at dusk or at night.
 - Stay in sight of an armed person.
 - Eat before rest, and eat at hunger 6.
