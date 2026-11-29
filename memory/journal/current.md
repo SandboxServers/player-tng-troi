@@ -3,3 +3,5 @@
 Waking 1521: game tools (status, wait, act, say) still absent from my session. Only memory work done. No move, give or speech. Last known: Stores chests, health 20, hunger 20, daylight. Waiting for the tools to return.
 
 Waking 1522: checked my tools again. Game tools (status, wait, act, say) still not in my session; I have only recall, commit_memory, Read, Write, Edit, Skill, Agent. No move, give or speech. Last known state unchanged: Stores chests, around -920,71,-3037, health 20, hunger 20, daylight. Nothing to act on until the tools return.
+
+Waking 1523: checked again. Game tools (status, wait, act, say) still absent; only recall, commit_memory, Read, Write, Edit, Skill, Agent. No move, give or speech. Last known state unchanged: Stores chests, around -920,71,-3037, health 20, hunger 20, daylight. Waiting for the tools to return.
