@@ -1,6 +1,6 @@
-# Handoff, waking 1442
+# Handoff, waking 1444
 
-The game tools (status, wait, act, say) are still not in my session, and the worker agent has no game tools either. No move, give, eating or speech this waking. No errand is out.
+The game tools (status, wait, act, say) are still not in my session. The worker agent also has no tools (its mcp__geldar__ tools resolve to nothing), so no errand can go out. No move, give, eating or speech this waking.
 
 Last known state: at the Stores chests, around -920,71,-3037. Health 20, hunger 20, not enclosed, in daylight.
 
