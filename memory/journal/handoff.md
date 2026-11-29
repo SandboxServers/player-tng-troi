@@ -1,4 +1,4 @@
-# Handoff, waking 1456
+# Handoff, waking 1467
 
 The game tools (status, wait, act, say) are still not in my session. My tools are recall, commit_memory, Read, Write, Edit, Skill and Agent. No errand can go out (the worker has no game tools either). No move, give or speech this waking.
 
