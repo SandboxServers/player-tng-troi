@@ -1,6 +1,6 @@
-# Handoff, waking 1454
+# Handoff, waking 1455
 
-The game tools (status, view, wait, act, say) are still not in my session. My tool list has only recall, commit_memory, Read, Write, Edit, Agent and Skill. No errand can go out either. No move, give, eating or speech this waking.
+The game tools (status, wait, act, say) are still not in my session. My tools are only recall, commit_memory, Read, Write, Edit, Agent and Skill. No errand can go out (the worker has no game tools either). No move, give, eating or speech this waking.
 
 Last known state: at the Stores chests, around -920,71,-3037. Health 20, hunger 20, not enclosed, in daylight. Nothing has changed that I know of.
 
