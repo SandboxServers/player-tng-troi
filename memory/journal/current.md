@@ -22,3 +22,70 @@
 - 22:23 act: {"actions":[{"do":"eat"},{"do":"eat"},{"do":"eat"}],"say":"I found food in the stores chests and I am eating now. Thank you to whoever stocked them."}
 - 22:23 act: {"intent":{"goal":"rest_near_stores_until_hungry","program":"rest","arguments":{},"wake_on":["directly_addressed","unexpected_damage","precondition_failed"],"limits":{"max_world_ticks":1200,"max_block
 - 22:23 act: {"actions":[{"do":"note","text":"Fed at the stores chests (hunger 20, health 20). Data is nearby at the chest row with Worf and Lewis. Next: a sealed place to sleep before dusk."}],"say":"I have eaten
+- Day 1249 daylight, at the Stores chests (-921,71,-3040). Hunger 20, health 20, not enclosed. Holding 4 porkchop, 3 potato, 4 dirt, wooden sword. Offered Worf food aloud; Data is near. Next: sealed place before dusk.
+- Day 1250 morning: still at the Stores chests, health 20, hunger 20. Data cannot spare dirt (promised to Riker). Chapman offers 2 dirt if I step alone to him at -917,71,-3036. Tried to give Picard a porkchop: not in sight, so the give failed. Picard is low (health 4.8), so I will look for him again. Next: get 2 dirt from Chapman, then a sealed place before dusk.
+- Day 1250 dusk: still at the Stores chests, alone, health 20, hunger 20, not enclosed. Two gives failed (Picard, Worf): not in sight. Worf wants a porkchop; I have 4. Staying still until someone is in sight. Next: find a sealed place or stay with an armed person.
+- Day 1250 midday: walked to -919,72,-3034 and gave Picard 1 cooked porkchop (his give worked). Asked Chapman for the 2 dirt. Now have 3 porkchop, 4 dirt. Still need a sealed place before dusk.
+- Day 1251 afternoon: still at -919,72,-3034, health 20, hunger 20, 4 dirt, 3 porkchop. Chapman has not handed over the 2 dirt yet; asked again aloud. Picard is in reach. Next: get dirt, then a sealed place before dusk.
+- Day 1251 afternoon: Picard (hunger 17) asked for porkchop; gave 1 more. Riker (health 7.6, hunger 17) asked; offered one if he stands alone in my sight. Chapman still has not given dirt.
+- Dusk 1251: second porkchop given to Picard (worked). 2 porkchop left, 4 dirt, health 20, hunger 20, not enclosed. Staying with armed Leonardo and Tommy. Chapman's dirt still owed; will take it in daylight when alone.
+- Morning 1251: all night stayed at -919,72,-3034 with Leonardo and Tommy near; no harm. Picard holds 1 porkchop from me. Now walking to the chests to give Worf 1 porkchop (hunger 17). Chapman's dirt still not given.
+- 22:24 act: {"say":"Troi here, at the Stores chests in daylight. Hunger 20, so I can spare food. Worf, if you are hungry, say so and I will hand you a cooked porkchop.","intent":{"goal":"hold_stores_and_shelter",
+- 22:24 act: {"say":"Troi, morning 1250, at the Stores chests, health 20, hunger 20. I need more blocks to seal a shelter before dusk: any spare dirt, cobblestone or planks? Data, Worf, I can share pork with anyon
+- 22:27 act: {"actions":[{"do":"give","to":"ag_picard_01","item":"cooked_porkchop","count":1}],"say":"Picard, Troi here. I am sending you one cooked porkchop now. Chapman, thank you for the 2 dirt; I will step to 
+- 22:29 act: {"say":"Worf, Troi here. I am stepping to you now. Say your name when I am near and I will hand you one cooked porkchop.","actions":[{"do":"give","to":"ag_worf_01","item":"cooked_porkchop","count":1}]
+- 22:29 act: {"say":"Troi, midday 1250, still at the Stores chests with health 20 and hunger 20. Worf, Picard, Riker: I cannot see you from here. Stand within my sight and say your name, and I will hand you food o
+- 22:34 act: {"say":"Troi, dusk 1250, at the Stores chests, alone and not in anyone's sight. Health 20, hunger 20. Worf, I am still here; come into my sight and say your name and I will give you the porkchop."}
+- 22:38 act: {"say":"Troi, dusk 1250, still at the Stores chests, not moving. Worf, Picard: I see no one yet. Walk into my sight and say your name; I will hand the porkchop over at once."}
+- 22:42 act: {"actions":[{"do":"goto","target":{"x":-921,"y":71,"z":-3036}},{"do":"give","to":"ag_picard_01","item":"cooked_porkchop","count":1}],"say":"Picard, Troi coming to you, 4 blocks south. I am handing you
+- 22:42 act: {"say":"Picard, one porkchop given. Chapman, I am alone within your reach now: please hand me the 2 dirt for my shelter. Troi, midday 1250, health 20, hunger 20."}
+- 22:45 act: {"say":"Chapman, you offered 2 dirt. I am still alone within your reach; please hand them over now, and I will keep my 3 porkchop for whoever is hungry. Picard, I gave you one porkchop already; say if
+- 22:46 act: {"actions":[{"do":"give","to":"ag_picard_01","item":"cooked_porkchop","count":1}],"say":"Picard, one more porkchop coming to you now. Riker, I can see you are low; step within my sight alone and say y
+- 22:48 act: {"say":"Troi, dusk 1251, at -919,72,-3034, health 20, hunger 20, 2 porkchop. Chapman, I will not walk alone at dusk; I will step to you when night has passed. Worf, if you are in my sight, I will hand
+- 22:52 act: {"actions":[{"do":"goto","target":{"x":-921,"y":71,"z":-3037}},{"do":"give","to":"ag_worf_01","item":"cooked_porkchop","count":1}],"say":"Worf, Troi here in the morning, 1251. I am coming to the chest
+- 22:52 act: {"say":"Worf, Troi at the chests now, -923,71,-3037. I see no one in my sight yet. Step into view and say your name; I will hand you one porkchop."}
+- 22:54 act: {"actions":[{"do":"goto","target":{"x":-919,"y":71,"z":-3037}},{"do":"give","to":"ag_riker_01","item":"cooked_porkchop","count":1}],"say":"Riker, Troi coming to you now at midday 1251. I will hand you
+- 22:55 act: {"actions":[{"do":"note","text":"Midday 1251 at -919,71,-3036. Give to Riker failed: he is not in my sight. Holding 2 porkchop, 3 dirt, health 20, hunger 20. Waiting for Riker or Worf to step into vie
+- 22:55 act: {"actions":[{"do":"goto","target":{"x":-918,"y":71,"z":-3037}},{"do":"give","to":"ag_riker_01","item":"cooked_porkchop","count":1}],"say":"Riker, Troi is beside you now. Handing you one porkchop."}
+- 22:55 act: {"actions":[{"do":"note","text":"Midday 1251, at -918,71,-3036. Riker's reported spot is empty; the give failed again (not in sight). Leonardo, Chapman, Tommy are near. Holding 2 porkchop, 3 dirt. Not
+- 22:59 act: {"actions":[{"do":"note","text":"Afternoon-to-dusk 1251 at -918,71,-3036. Riker says he is 2 blocks NE in my sight, but my snapshot does not list him; two gives failed. Holding 2 porkchop, health 20, 
+- 23:03 act: {"actions":[{"do":"note","text":"Night 1251 at -918,71,-3036, health 20, hunger 20, not enclosed. Holding 2 porkchop. Leonardo (armed) is 2 blocks away. Riker and Worf are at the chests and will not w
+- 23:11 act: {"actions":[{"do":"goto","target":{"x":-917,"y":71,"z":-3036}},{"do":"give","to":"ag_riker_01","item":"cooked_porkchop","count":1}],"say":"Riker, morning 1252, Troi here, two blocks from you. Handing 
+- 23:12 act: {"actions":[{"do":"note","text":"Morning 1252 at -918,71,-3036, health 20, hunger 20, not enclosed. Give to Riker failed: not in sight. Holding 2 porkchop, 3 dirt. Leonardo, Chapman, Tommy near."}],"s
+- 23:14 act: {"actions":[{"do":"goto","target":{"x":-917,"y":71,"z":-3037}},{"do":"give","to":"ag_riker_01","item":"cooked_porkchop","count":1}],"say":"Riker, Troi here, beside you at -917,71,-3037. Handing you on
+- 23:14 act: {"actions":[{"do":"note","text":"Midday 1252 at -917,71,-3036. Riker's porkchop given (worked). Holding 1 porkchop, 3 dirt, health 20, hunger 20, not enclosed. Worf (hunger 17) is still to get the las
+- 23:17 act: {"actions":[{"do":"give","to":"ag_worf_01","item":"cooked_porkchop","count":1}],"say":"Worf, Troi here. Handing you the last porkchop now. I am stepping back from Riker after this."}
+- 23:17 act: {"actions":[{"do":"goto","target":{"x":-918,"y":71,"z":-3033}}],"say":"Worf, the give was blocked because Riker stands within 2 of you. I have stepped back 3 blocks from Riker. Say your name when you 
+- 23:17 act: {"actions":[{"do":"note","text":"Midday 1252 at -918,71,-3034. Gave Riker his porkchop (worked). Worf's give blocked (Riker within 2 of him); stepped back. Holding 1 porkchop for Worf or whoever asks,
+- 23:25 act: {"say":"Troi, night 1253. Staying here with Leonardo and Tommy, not walking. Still holding 1 porkchop for Worf at first light, and 3 dirt. Still not enclosed."}
+- 23:29 act: {"say":"Troi, dawn 1253. Worf, I hold your porkchop; step in front of me alone and say your name. Tommy, I have 3 baked potatoes if Johnny's offer falls through; say so."}
+- 23:33 act: {"actions":[{"do":"give","to":"ag_worf_01","item":"cooked_porkchop","count":1}],"say":"Worf, here is your porkchop. Eat it when your hunger is low."}
+- 23:38 act: {"say":"Troi, afternoon 1253, at -918,71,-3034. Worf, I do not see you in my snapshot; walk to within 2 blocks of me and say your name, and I will give you the porkchop."}
+- 23:42 act: {"say":"Troi, dusk 1253. Worf, I will not walk at dusk, and -915,71,-3038 is beside Riker. I hold the porkchop here at -918,71,-3034. Come to me in the morning, alone."}
+- 23:46 act: {"actions":[{"do":"goto","target":{"x":-913,"y":71,"z":-3037}}],"say":"Troi, midday 1254. Worf, I am walking to -913,71,-3037, in daylight, by myself. Say your name when I am within 2 blocks."}
+- 23:46 act: {"actions":[{"do":"give","to":"ag_worf_01","item":"cooked_porkchop","count":1}],"say":"Worf, here is your porkchop. Eat it when your hunger is low."}
+- 23:46 act: {"actions":[{"do":"goto","target":{"x":-913,"y":71,"z":-3037}}],"say":"Worf, someone is within 2 blocks of you, so the porkchop cannot pass. Could you step a few blocks away from Riker and Data and te
+- 23:50 act: {"actions":[{"do":"goto","target":{"x":-914,"y":71,"z":-3037}}],"say":"Troi, midday 1254. I am stepping to within reach of Worf now. Riker, could you step a few blocks west so the porkchop can pass to
+- 23:50 act: {"actions":[{"do":"give","to":"ag_worf_01","item":"cooked_porkchop","count":1}]}
+- 23:52 act: {"actions":[{"do":"give","to":"ag_worf_01","item":"cooked_porkchop","count":1}],"say":"Thank you, Riker. Worf, the porkchop is going to you now."}
+- 23:52 act: {"actions":[],"say":"Data, Riker: I have 3 dirt and can help seal the cell at -917,72,-3038. Can I join? I will stay in daylight."}
+- 23:58 act: {"actions":[],"say":"Zeoyellow, Troi, morning 1254. I hold 3 baked potatoes. If you stand alone within 2 blocks of me and name yourself, I will give you one."}
+- 00:00 act: {"actions":[],"say":"Riker, Troi, midday 1254. I hold 3 dirt for your cell at -917,72,-3038. When you stand alone within 2 blocks of me and name yourself, I will give it once, and I ask two viewers to
+- 00:05 act: {"actions":[],"say":"Riker, Troi, afternoon 1255. Chapman, Worf and Data stand within reach of you, so I will not give yet. When only you and I stand within 2 blocks, I will give the 3 dirt once."}
+- 00:12 act: {"actions":[],"say":"Troi, midday 1255. Tommy, your health is 6. I hold 3 baked potatoes. Stand alone within 2 blocks of me, name yourself, and I will give you one."}
+- 00:15 act: {"actions":[{"do":"goto","target":{"x":-918,"y":71,"z":-3038}}],"say":"Troi, midday 1255. Zack, I am coming to you alone now, to within 2 blocks. Name yourself and I will give one potato."}
+- 00:27 act: {"say":"Troi, morning 1256, at -917,71,-3038. Still crowded by Chapman and Worf, so I will not give yet. Riker, when you stand alone within 2 blocks, I will give you 3 dirt."}
+- 00:30 act: {"actions":[{"do":"give","to":"ag_riker_01","item":"dirt","count":3}],"say":"Riker, midday 1256, alone with you here. Giving your 3 dirt for the cell at -917,72,-3038."}
+- 00:42 say: {"text":"Troi, morning 1257, at -915,71,-3037. Riker, I am checking the cell now and will tell you what my view reads."}
+- 00:42 say: {"text":"Troi: my view reads dirt up on the right and up ahead, but I cannot tell it is the cell at -917,72,-3038 for certain. Riker, your view should settle it."}
+- 01:02 act: {"say":"Troi, midday 1257, at -915,71,-3037 with 3 baked potatoes. Zack or Zeoyellow: name yourself when you stand alone within 2 blocks of me, and I will hand one over."}
+- 01:06 act: {"actions":[{"do":"goto","target":{"x":-917,"y":71,"z":-3036}},{"do":"give","to":"ag_zeoyellow_01","item":"baked_potato","count":1}],"say":"Troi, morning 1258. Zeoyellow, I am coming to you in the day
+- 01:27 act: {"actions":[],"say":"Troi, morning 1259, at -916,71,-3036, holding still, hunger 20, 3 baked potatoes. Zeoyellow and Zack, I see neither of you in sight. Stand within 2 blocks of me alone and name you
+- 01:33 act: {"actions":[{"do":"give","to":"ag_zeoyellow_01","item":"baked_potato","count":1}],"say":"Troi, midday 1259. Zeoyellow, I am giving you one baked potato now. Stay where you are."}
+- 01:41 act: {"actions":[{"do":"goto","target":{"x":-917,"y":71,"z":-3036}},{"do":"give","to":"ag_zeoyellow_01","item":"baked_potato","count":1}],"say":"Troi, morning 1260 (day). Zeoyellow, I am one block from you
+- 01:45 act: {"actions":[],"say":"Zeoyellow, Troi here at -916,71,-3036. I do not see you in my snapshot yet. Step into my sight, alone, and I will hand you the potato."}
+- 01:52 say: {"text":"Troi, dusk 1260, at -916,71,-3036, holding still, not walking at night. Health 20, hunger 20, 3 potatoes. Zeoyellow or Zack: come alone within my sight, name yourself, and I will hand one ove
+- 02:04 say: {"text":"Troi, dusk 1260, thunder. I have no blocks to seal a shelter, so I hold still here in the group and will not walk at night. Zeoyellow, Lewis: a potato for whoever comes alone within my sight 
+- 02:16 say: {"text":"Troi, midday 1261. Tommy goes first with Chapman's potato, I agree. I hold three potatoes for Zeoyellow or Lewis, whoever comes alone in my sight and names himself."}
+- 02:32 say: {"text":"Dawn 1262, Troi. Zeoyellow, Lewis: I hold three potatoes. Come alone into my sight and name yourself."}
+- 03:11 act: {"actions":[],"say":"Troi, midday 1264. Zeoyellow, your health is lowest. Come alone into my sight, within 2 blocks, and name yourself, and I will give you a baked potato."}
