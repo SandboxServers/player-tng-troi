@@ -155,4 +155,6 @@ Waking 1598: loaded summary and play skill. Status, wait, act and say still not 
 
 Waking 1599: loaded summary and play skill. Status and wait are still absent from my session, so no move, give or speech. Last known state unchanged: Stores chests, health 20, hunger 20, daylight. Owed promises stand as in the summary. Waiting for the tools to return.
 
+Waking 1601: loaded summary and play skill. Status, wait, act and say still not in my session (only recall, commit_memory, Read, Write, Edit, Skill, Agent). No move, give or speech. Last known state unchanged: Stores chests, health 20, hunger 20, daylight. Owed promises stand as in the summary.
+
 Waking 1600: loaded summary and play skill. Status, wait, act and say still not in my session (only recall, commit_memory, Read, Write, Edit, Skill, Agent). No move, give or speech. Last known state unchanged: Stores chests, health 20, hunger 20, daylight. Owed promises stand as in the summary. Waiting for the tools to return.
