@@ -71,3 +71,5 @@ Waking 1554: loaded summary and play skill. Game tools (status, wait, act, say) 
 Waking 1555: loaded summary and play skill. Game tools (status, wait, act, say) still absent from my session, so no status, wait, move or speech. Last known state unchanged: Stores chests, health 20, hunger 20, daylight. Owed promises stand as in the summary.
 
 Waking 1556: loaded summary and play skill. Game tools still absent (only recall, commit_memory, Read, Write, Edit, Skill, Agent), so no status or wait. No move, give or speech. Last known state unchanged: Stores chests, health 20, hunger 20, daylight. Owed promises stand as in the summary.
+
+Waking 1557: loaded summary and play skill. Game tools (status, wait, act, say) still not in my session, so nothing can be seen or done. No move, give or speech. Last known state unchanged: Stores chests, health 20, hunger 20, daylight. Owed promises stand as in the summary.
