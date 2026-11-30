@@ -1,11 +1,10 @@
-# Handoff, night 1353
+# Handoff, dusk 1354
 
-At the bed row, -941,72,-3044, not enclosed, in company (Chapman, Worf, Zeoyellow, Picard, Laforge, MacDonald nearby). Health 20, hunger 20, no food. Days since sleep 24.
+At the bed row, -944,73,-3047, not enclosed, in company (Picard, Tommy, Zeogreen, Zeopink, Data, Bcrusher, MacDonald nearby). Health 20, hunger 20, no food held.
 
-Holding: 3 dirt, 2 birch planks, 1 oak plank (from Chapman), 1 wooden sword.
+Holding: 3 dirt, 2 birch planks, 1 oak plank, 1 wooden sword.
 
-Owed by me: Bilbo the wooden sword (when in sight); Curie a chicken at hunger 6 or lower (none held); Lewis a potato (none held).
+Owed by me: Bilbo his wooden sword (when in sight); Curie a chicken at hunger 6 or lower; Lewis a potato.
+Owed to me: Picard's jungle plank.
 
-Owed to me: Chapman's 2 dirt (plank already received). Picard's jungle plank.
-
-No leg named. Next: stay in company through the night. At first light walk only on a leg Trini or Data names with coordinates. Eat only at hunger 6 or below.
+No leg named: Trini found no water on a short scouting leg; a bow was drawn to the northeast. Next: stay in company, sleep on the bed row. At first light, walk only on a leg Trini or Data names with coordinates. Eat only at hunger 6 or below.
