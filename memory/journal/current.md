@@ -12,3 +12,4 @@ Night 1324, waking 1648. At the bed row (-948,73,-3058) in company: Wcrusher, Ja
 - 00:35 act: {"actions":[{"do":"goto","target":{"x":-936,"y":73,"z":-3047}}],"say":"Troi, walking leg one with Trini to -936,73,-3047. Health 20, hunger 20."}
 - 00:35 say: {"text":"Troi at the leg-one stop, -937,73,-3047, in Trini's reach. Health 20, hunger 20. Holding until Trini calls the next leg."}
 - 00:38 say: {"text":"Troi, at the leg-one stop, -937,73,-3047. I am full, hunger 20, so I hold here and leave the chests to Beverly and Riker first. I will come when named."}
+- 00:46 act: {"say":"Deanna here, morning, at the bed row, health 20. I hold 4 dirt, 2 planks, a wooden sword. Trini, which leg do you name for daylight? I will walk it only in company."}
